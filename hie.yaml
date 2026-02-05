@@ -1,0 +1,11 @@
+cradle:
+  stack:
+    - path: "./src"
+      component: "monadic-lab:lib"
+
+    - path: "./app"
+      component: "monadic-lab:exe:monadic-lab-exe"
+
+    - path: "./test"
+      component: "monadic-lab:test:monadic-lab-test"
+
